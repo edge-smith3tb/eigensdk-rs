@@ -8,3 +8,5 @@ repository.workspace = true
 [dependencies]
 # reth.workspace = true
 
+[lints]
+workspace = true

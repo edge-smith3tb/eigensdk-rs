@@ -6,7 +6,8 @@ rust-version.workspace = true
 repository.workspace = true
 
 [dependencies]
-# reth.workspace = true
+eigensdk-client-eth.workspace = true
+
 
 [lints]
 workspace = true

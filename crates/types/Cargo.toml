@@ -9,3 +9,4 @@ repository.workspace = true
 # reth.workspace = true
 ethers =  "2.0.14"
 num-bigint = "0.4.4"
+eigensdk-crypto-bls.workspace = true

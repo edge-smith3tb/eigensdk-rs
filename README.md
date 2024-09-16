@@ -27,7 +27,7 @@ You can run any [example](https://github.com/Layr-Labs/eigensdk-rs/tree/main/exa
 
 Example :
   
-```
+```bash
 cargo run --example get_quorum_count
 ```
 
@@ -40,7 +40,7 @@ To test locally and raise a PR :-
 
 
 You need `foundry` , `docker` and `make` and `nightly rust` to successfully run it. Also, the `docker` engine has to be running for all the tests to execute correctly.
-```
+```bash
 make pr
 ```
 At least 1 `approving` review is required to merge the PR.
@@ -55,7 +55,7 @@ Add the following variables to your env
 
  and then run the following command
 
-```
+```bash
 make fireblocks-tests
 
 ```
@@ -67,17 +67,17 @@ Test coverage should aim to be around 80%.
 Here's how to generate test coverage reports:
 
 Install llvm tools:
-```
+```bash
 make deps
 ```
 
 Run the tests with coverage instrumentations:
-```
+```bash
 make coverage
 ```
 
 Open the coverage html report in a web browser:
-```
+```bash
 open target/llvm-cov/html/index.html
 ```
 
